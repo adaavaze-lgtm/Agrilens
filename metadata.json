@@ -1,0 +1,6 @@
+{
+  "name": "AgriLens AI",
+  "description": "Expert plant pathologist and agricultural AI assistant that analyzes plant photos to diagnose diseases and recommend remedies.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
